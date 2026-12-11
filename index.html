@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Manta Home Design and Build · Company Profile</title>
+<meta name="description" content="Manta Home Design and Build รับเหมาก่อสร้าง ต่อเติม รีโนเวท หลังคาโครงเหล็ก ครบวงจร ใส่ใจทุกตารางเมตร">
+<meta property="og:title" content="Manta Home Design and Build · Company Profile">
+<meta property="og:description" content="รับเหมาก่อสร้าง ต่อเติม รีโนเวท ครบวงจร โดยทีมช่างมืออาชีพ">
+<meta property="og:image" content="p19_1.jpg">
+<meta name="theme-color" content="#6B4A2E">
+<link rel="icon" href="manta_icon.png">
+<link rel="stylesheet" href="fonts.css">
+<style>
+/* Manta Home Design and Build · Company Profile v12 — ธีมไฟ (แดงอิฐ/ส้มอาทิตย์) + ทองแชมเปญ + ดิน (น้ำตาล/ครีม) · ฟอนต์ Anuphan / IBM Plex Sans Thai ตาม html เดิม */
+:root{
+  --bg:#F3EAD8; --surface:#fff; --ink:#6B4A2E; --muted:#86684F; --line:#E2D3B6;
+  --fire:#B23A22; --sun:#E07B2E; --earth:#6B4A2E; --deep:#4A311D;
+  --navy:#6B4A2E; --navy2:#7C5736; --gold:#C9A24A; --gold-ink:#8A6A22; --gold-lt:#E3C77F;
+  --display:"Anuphan","IBM Plex Sans Thai",system-ui,sans-serif;
+  --body:"IBM Plex Sans Thai","Anuphan",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --wrap:1160px; --radius:4px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.75}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.3;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+.print-only{display:none!important}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--navy) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #ffffff1a;color:#fff}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.mlogo{display:inline-flex;align-items:center;gap:.55em;font-size:16px;line-height:1}
+.mlogo .mk{height:2.5em;width:auto;display:block}
+.mlogo .mdiv{display:block;width:1px;align-self:stretch;margin-block:-.15em;background:rgba(255,255,255,.75)}
+.mlogo .mw{display:flex;flex-direction:column;align-items:flex-start}
+.mlogo .mw img{height:1.05em;width:auto;display:block}
+.mlogo .mw small{display:block;margin-top:.5em;font-family:var(--mono);font-size:.42em;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-lt);white-space:nowrap}
+.lg-nav{font-size:16px}
+.lg-nav .mw small{font-size:.5em;letter-spacing:.12em}
+.lg-big{font-size:clamp(26px,3.6vw,40px)}
+.lg-fill{font-size:18px}
+.mlogo.on-light .mdiv{background:rgba(74,49,29,.7)}
+.mlogo.on-light .mw small{color:var(--gold-ink)}
+.brand b{font-family:var(--display);font-weight:600;font-size:17px;white-space:nowrap;display:block;line-height:1.1}
+.brand small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--gold-lt);text-transform:uppercase}
+.links{display:flex;gap:4px;list-style:none;margin:0;padding:0;align-items:center}
+.links a{text-decoration:none;padding:8px 12px;border-radius:var(--radius);font-size:15px;color:#F3EAD8}
+.links a:hover{color:var(--gold-lt)}
+.pdf{font:500 14px/1 var(--body);padding:9px 14px;border-radius:var(--radius);border:1px solid var(--gold);background:transparent;color:var(--gold-lt);cursor:pointer;margin-left:6px}
+.pdf:hover{background:var(--gold);color:var(--navy)}
+@media (max-width:820px){.links li:not(:last-child){display:none}}
+
+/* hero (ปก) */
+.hero{position:relative;color:#fff;min-height:clamp(540px,82vh,780px);display:flex;align-items:flex-end;overflow:hidden;background:var(--deep)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;animation:settle 1.6s ease-out both}
+@keyframes settle{from{transform:scale(1.06)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(74,49,29,.25) 0%,rgba(74,49,29,.05) 32%,rgba(74,49,29,.88) 78%,var(--deep) 100%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(74,49,29,.62) 0%,rgba(74,49,29,.25) 45%,rgba(74,49,29,0) 70%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-block:56px 44px}
+.hero .eyebrow{color:var(--gold-lt)}
+.hero h1{font-size:clamp(32px,6vw,68px);font-weight:500;letter-spacing:-.01em;margin-top:14px}
+.hero h1 em{font-style:normal;color:var(--gold-lt)}
+.hero .lede{font-size:clamp(16px,1.9vw,19px);max-width:46ch;margin-top:16px;color:rgba(255,255,255,.88)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .hcap{margin-top:22px;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:rgba(255,255,255,.6)}
+.hero .stamp{position:absolute;right:clamp(16px,4vw,40px);top:24px;z-index:1;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-lt);border:1px solid #E07B2E;padding:6px 10px;border-radius:2px;background:#4A311D88}
+.btn{display:inline-flex;align-items:center;gap:8px;font:500 15px/1 var(--body);padding:14px 20px;border-radius:var(--radius);text-decoration:none;border:1px solid transparent;cursor:pointer}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--gold-lt)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+
+/* section basics */
+section.block{padding-block:clamp(60px,8vw,104px)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.head{display:grid;gap:12px;margin-bottom:36px}
+.head h2{font-size:clamp(28px,4vw,44px);color:var(--navy)}
+.head p{color:var(--muted);max-width:60ch}
+.ruler{height:14px;margin-block:36px;background:
+  repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 12px) bottom/100% 6px no-repeat,
+  repeating-linear-gradient(90deg,var(--gold) 0 1px,transparent 1px 60px) bottom/100% 14px no-repeat;
+  border-bottom:1px solid var(--line)}
+.ph{position:relative;overflow:hidden;border-radius:var(--radius);background:var(--line)}
+.ph img{width:100%;height:100%;object-fit:cover}
+
+/* about */
+.about-sec{background:var(--surface)}
+.about-hero{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,5vw,64px);align-items:center;background:var(--navy);color:#fff;border-radius:6px;padding:clamp(28px,5vw,56px)}
+.about-hero .biglogo{justify-self:center}
+.about-hero blockquote{margin:0;font-family:var(--display);font-size:clamp(21px,2.6vw,30px);line-height:1.55;font-weight:400}
+.about-hero blockquote span{color:var(--gold-lt)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}
+.fact{padding:22px 18px;border-left:1px solid var(--line)}
+.fact:first-child{border-left:0;padding-left:0}
+.fact b{display:block;font-family:var(--display);font-size:clamp(24px,3.2vw,36px);font-weight:500;line-height:1.15;color:var(--navy)}
+.fact b sub{font-size:.45em;vertical-align:baseline;margin-left:4px;color:var(--gold-ink);font-family:var(--mono)}
+.fact span{font-size:14px;color:var(--muted)}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);margin-top:8px}
+.pillars div{padding:20px 16px 0 0;border-top:2px solid var(--gold);margin-right:16px}
+.pillars h3{font-size:18px;color:var(--navy)}
+.pillars p{font-size:14px;color:var(--muted)}
+@media (max-width:860px){.about-hero{grid-template-columns:1fr}.about-hero .biglogo{font-size:14px}.facts{grid-template-columns:1fr 1fr}.fact{border-left:0;padding-left:0;border-top:1px solid var(--line)}.fact:nth-child(-n+2){border-top:0}}
+@media (max-width:480px){.pillars{grid-template-columns:1fr}}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.svc .ph{border-radius:0;aspect-ratio:4/3}
+.svc .sc{display:flex;gap:12px;align-items:center;padding:14px 16px}
+.svc .ic{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);color:var(--gold-ink);display:grid;place-items:center}
+.svc .ic svg{width:24px;height:24px}
+.svc h3{font-size:19px;color:var(--navy)}
+.svc p{font-size:14px;color:var(--muted);line-height:1.5}
+@media (max-width:900px){.services{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.services{grid-template-columns:1fr}}
+
+/* before / after */
+.ba-sec{background:var(--bg)}
+.ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:760px){.ba-grid{grid-template-columns:1fr}}
+figure.ba{margin:0}
+.compare{position:relative;aspect-ratio:1/1;overflow:hidden;border-radius:var(--radius);background:var(--line);--x:50%;user-select:none;touch-action:pan-y}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.compare .before{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.compare .bar{position:absolute;top:0;bottom:0;left:var(--x);width:2px;margin-left:-1px;background:#fff;pointer-events:none;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.compare .knob{position:absolute;top:50%;left:var(--x);width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;pointer-events:none;box-shadow:0 2px 10px rgba(0,0,0,.25);font:600 15px/1 var(--mono)}
+.compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.compare .tag{position:absolute;bottom:12px;z-index:2;font:500 12px/1 var(--display);letter-spacing:.04em;padding:7px 12px;border-radius:2px;background:rgba(74,49,29,.85);color:#fff;pointer-events:none}
+.compare .tag.l{left:12px}.compare .tag.r{right:12px;background:var(--gold);color:var(--navy)}
+.compare:has(input:focus-visible){outline:2px solid var(--gold);outline-offset:3px}
+.ba figcaption{margin-top:14px;display:grid;gap:2px}
+.ba figcaption b{font-family:var(--display);font-weight:500;font-size:18px;color:var(--navy)}
+.ba figcaption span{font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+/* process */
+.proc-sec{background:var(--surface);border-block:1px solid var(--line)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);counter-reset:s}
+.steps li{counter-increment:s;padding:20px 14px 4px 0;border-top:2px solid var(--line);position:relative;min-width:0}
+.steps li::before{content:"0" counter(s);font-family:var(--mono);font-size:12px;color:var(--gold-ink);display:block;margin-bottom:6px}
+.steps li::after{content:"";position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+.steps h3{font-size:17px;color:var(--navy)}
+.steps p{font-size:13.5px;color:var(--muted);margin-top:2px;line-height:1.5}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.team figure{margin:0}
+.team .ph{aspect-ratio:3/4}
+.team figcaption{margin-top:8px;font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.04em}
+@media (max-width:980px){.steps{grid-template-columns:repeat(3,1fr);row-gap:26px}.team{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps{grid-template-columns:1fr 1fr}}
+
+/* projects (web) */
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.frow{display:flex;gap:14px;align-items:baseline;margin-bottom:12px}
+.frow:last-of-type{margin-bottom:28px}
+.flab{flex:none;width:76px;font:500 11.5px/1 var(--mono);letter-spacing:.06em;color:var(--gold-ink);padding-top:12px}
+@media (max-width:600px){.frow{flex-direction:column;gap:8px}.flab{padding-top:0}}
+.empty{color:var(--muted);grid-column:1/-1}
+.pinb{position:absolute;left:10px;top:10px;font:500 11px/1 var(--body);padding:6px 9px;border-radius:2px;background:var(--gold);color:var(--navy)}
+.card .meta span,.card .meta i,.pcard .meta span,.pcard .meta i{white-space:nowrap}
+.card .meta em,.pcard .meta em{font-style:normal;flex:1;min-width:0;text-align:right;color:var(--muted)}
+.chip{font:500 14px/1 var(--body);padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.chip:hover{color:var(--ink);border-color:var(--gold)}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.chip small{font-family:var(--mono);font-size:11px;margin-left:6px;opacity:.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:34px 22px}
+.card{display:grid;gap:10px;text-align:left;background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;min-width:0;align-content:start}
+.card .ph{aspect-ratio:4/3}
+.card .ph img{transition:transform .5s ease}
+.card:hover .ph img{transform:scale(1.04)}
+.card .count{position:absolute;right:10px;bottom:10px;font:500 11px/1 var(--mono);padding:6px 8px;border-radius:2px;background:rgba(74,49,29,.8);color:#fff}
+.card .meta,.pcard .meta{display:flex;gap:10px;align-items:baseline;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.card .meta i,.pcard .meta i{font-style:normal;color:var(--gold-ink)}
+.card h3,.pcard h3{font-size:18px;line-height:1.45;color:var(--navy)}
+.card .loc,.pcard .loc,.ploc{font-size:14px;color:var(--muted);display:flex;gap:6px;align-items:flex-start}
+.card .loc svg,.pcard .loc svg,.ploc svg{flex:none;margin-top:5px;color:var(--gold)}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100%;color:#fff}
+dialog::backdrop{background:rgba(42,28,16,.95)}
+.lb{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom))}
+.lb-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;max-width:1100px;width:100%;margin-inline:auto}
+.lb-top h3{font-size:clamp(16px,2vw,20px)}
+.lb-top p{font-family:var(--mono);font-size:12px;color:#E6D5B8;margin-top:4px}
+.lb-stage{position:relative;display:grid;place-items:center;min-height:0;padding-block:16px}
+.lb-stage img{height:min(calc(100svh - 190px),calc((100vw - 32px)*4/3));aspect-ratio:3/4;width:auto;max-width:100%;object-fit:contain;background:#2a1c10;border-radius:2px}
+.lb-btn{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;cursor:pointer;flex:none;font-size:18px}
+.lb-btn:hover{background:rgba(255,255,255,.22)}
+.lb-prev,.lb-next{position:absolute;top:50%;margin-top:-22px}
+.lb-prev{left:0}.lb-next{right:0}
+.lb-thumbs{display:flex;gap:8px;justify-content:center;overflow-x:auto}
+.lb-thumbs button{flex:none;width:64px;height:64px;padding:0;border:2px solid transparent;border-radius:3px;overflow:hidden;cursor:pointer;background:none;opacity:.55}
+.lb-thumbs button[aria-current="true"]{border-color:var(--gold);opacity:1}
+.lb-thumbs img{width:100%;height:100%;object-fit:cover}
+
+/* contact */
+.contact{background:var(--navy);color:#F3EAD8;position:relative}
+.contact .eyebrow{color:var(--gold-lt)}
+.contact-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.contact figure{margin:0}
+.contact figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;border-radius:var(--radius)}
+.contact h2{font-size:clamp(30px,4.2vw,46px);margin-top:14px;color:#fff}
+.contact .sub{color:#E6D5B8;margin-top:6px}
+.contact .person{margin-top:26px;padding-top:20px;border-top:1px solid #ffffff22}
+.contact .person b{font-family:var(--display);font-size:24px;font-weight:500;display:block;color:var(--gold-lt)}
+.contact .person span{color:#E6D5B8;font-size:14px}
+.rows{display:grid;margin-top:20px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px solid #ffffff22;flex-wrap:wrap}
+.row .k{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#E6D5B8;display:block}
+.row .v{font-size:clamp(17px,2vw,22px);font-family:var(--display);word-break:break-all;text-decoration:none}
+.row a.v:hover{color:var(--gold-lt)}
+.copy{font:500 13px/1 var(--body);padding:9px 14px;border-radius:var(--radius);border:1px solid #ffffff33;background:transparent;color:#F3EAD8;cursor:pointer}
+.copy:hover{border-color:var(--gold-lt);color:var(--gold-lt)}
+.line-box{display:flex;align-items:center;gap:16px;margin-top:22px}
+.btn-line{display:inline-flex;align-items:center;gap:12px;text-decoration:none;background:#fff;color:var(--navy);padding:10px 20px 10px 10px;border-radius:6px;border:1px solid var(--gold-lt);transition:transform .2s}
+.btn-line:hover{transform:translateY(-1px)}
+.btn-line .line-ic{width:40px;height:40px;flex:none}
+.btn-line b{display:block;font:600 17px/1.2 var(--display)}
+.btn-line small{display:block;font-size:13px;color:var(--muted)}
+.socials{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.socials a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:14px;padding:8px 16px 8px 10px;border:1px solid #E3C77F66;border-radius:999px;color:#fff;transition:border-color .2s}
+.socials a:hover{border-color:var(--gold-lt)}
+.socials svg{width:26px;height:26px;padding:5px;border-radius:50%;background:#ffffff14;color:var(--gold-lt);flex:none}
+.socials a span{display:flex;flex-direction:column;line-height:1.25;font-weight:500}
+.socials small{font-family:var(--mono);font-size:11.5px;color:var(--gold-lt);font-weight:400}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}.contact figure img{aspect-ratio:1/1}}
+footer{background:var(--deep);color:#CDB797;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:22px}
+footer b{color:var(--gold-lt);font-weight:500}
+
+/* ================= พิมพ์ A4 แนวตั้ง ================= */
+@page{size:A4 portrait;margin:0}
+@media print{
+  .hero::before{display:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact;animation:none!important}
+  html,body{background:var(--bg);font-size:11.5pt}
+  .screen-only{display:none!important}
+  .print-only{display:revert!important}
+  .pg.print-only{display:flex!important}
+  section.block{padding:0}
+  section.pg,figure.pg{padding:14mm 14mm 9mm}
+  .wrap{max-width:none;padding:0}
+  .pg{width:210mm;height:297mm;overflow:hidden;break-after:page;page-break-after:always;position:relative;display:flex;flex-direction:column;padding:14mm 14mm 9mm;background:var(--bg)}
+  .pg:last-child{break-after:auto}
+  .pg>.wrap{flex:1;min-height:0;display:flex;flex-direction:column}
+  .pfoot{display:flex!important;justify-content:space-between;align-items:center;margin-top:auto;padding-top:4mm;border-top:1px solid var(--line);font-family:var(--mono);font-size:8pt;letter-spacing:.06em;color:var(--muted)}
+  .pfoot b{font-family:var(--display);color:var(--gold-ink);font-size:10pt}
+  .pfoot.dk{border-color:#ffffff22;color:#E6D5B8}.pfoot.dk b{color:var(--gold-lt)}
+  .head{margin-bottom:6mm;gap:2mm}
+  .head h2,.phead h2{font-size:26pt;color:var(--navy)}
+  .phead{display:grid;gap:2mm;margin-bottom:5mm}
+  .phead h2 small{font-size:.5em;color:var(--muted);font-weight:400}
+
+  /* ปก */
+  section.hero.pg{padding:0}
+  .hero{min-height:0;align-items:stretch;color:#fff;background:var(--deep)}
+  .hero>img{object-position:50% 50%}
+  .hero::after{background:linear-gradient(180deg,rgba(74,49,29,.85) 0%,rgba(74,49,29,.55) 12%,rgba(74,49,29,0) 28%,rgba(74,49,29,0) 45%,rgba(74,49,29,.9) 72%,var(--deep) 100%)}
+  .cover-logo{position:absolute;z-index:2;top:14mm;left:14mm;filter:drop-shadow(0 .6mm 1.8mm rgba(42,28,16,.55))}
+  .lg-cover{font-size:7mm}
+  .hero .stamp{top:14mm;right:14mm}
+  .hero .wrap{margin-top:auto;padding:0 14mm 14mm;flex:none;display:block}
+  .hero h1{font-size:36pt;max-width:none}
+  .hero .lede{font-size:14pt}
+
+  /* เกี่ยวกับเรา */
+  .about-hero{flex:1;min-height:0;grid-template-columns:1fr;justify-items:center;text-align:center;align-content:center;gap:12mm;padding:14mm}
+  .lg-big{font-size:10mm}
+  .about-hero blockquote{font-size:17pt;max-width:150mm}
+  .ruler{margin-block:6mm}
+  .facts{grid-template-columns:repeat(4,1fr)}
+  .fact{padding:4mm 3mm;border-left:1px solid var(--line);border-top:0}
+  .fact:first-child{border-left:0;padding-left:0}
+  .fact b{font-size:19pt}
+  .fact span{font-size:9pt}
+  .pillars{grid-template-columns:repeat(3,1fr);margin-top:5mm}
+  .pillars div{padding-top:3mm}
+  .pillars h3{font-size:12.5pt}.pillars p{font-size:9.5pt}
+
+  /* บริการ */
+  .services{flex:1;min-height:0;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,minmax(0,1fr));gap:5mm}
+  .svc .ph{aspect-ratio:auto;flex:1;min-height:0}
+  .svc .sc{padding:3mm 4mm}
+  .svc .ic{width:10mm;height:10mm}
+  .svc h3{font-size:13pt}.svc p{font-size:9.5pt}
+
+  /* ก่อน/หลัง: หนึ่งงานต่อหน้า ภาพเทียบซ้าย-ขวา */
+  .ba-grid{display:block}
+  figure.ba.pg{margin:0}
+  .compare{aspect-ratio:auto;display:grid;grid-template-columns:1fr 1fr;gap:4mm;background:none;overflow:visible}
+  .compare img{position:relative;inset:auto;height:100%;min-height:0;border-radius:3px}
+  .compare .before{clip-path:none;order:-1}
+  .compare .bar,.compare .knob,.compare input{display:none}
+  .compare .tag{bottom:auto;top:3mm;font-size:10pt;padding:1.5mm 4mm}
+  .compare .tag.l{left:3mm}
+  .compare .tag.r{right:auto;left:calc(50% + 2mm + 3mm)}
+  .compare.main{flex:1.6;min-height:0}
+  .ba .sub{flex:1;min-height:0;margin-top:4mm;display:flex!important}
+  .ba .sub .compare{flex:1;min-height:0}
+  .ploc{font-size:10.5pt}
+
+  /* ขั้นตอน */
+  .steps{grid-template-columns:repeat(3,1fr);row-gap:6mm}
+  .steps h3{font-size:13pt}.steps p{font-size:9.5pt}
+  .team{flex:1;min-height:0;margin-top:8mm;grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:4mm}
+  .team figure{display:flex;flex-direction:column;min-height:0}
+  .team .ph{aspect-ratio:auto;flex:1;min-height:0}
+  .team figcaption{font-size:8.5pt;margin-top:1.5mm}
+
+  /* ผลงาน */
+  .port .pgrid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,minmax(0,1fr));gap:5mm 4mm}
+  .port.p2 .pgrid{grid-template-rows:repeat(3,minmax(0,1fr))}
+  .pcard{display:flex;flex-direction:column;gap:1.2mm;min-height:0}
+  .pcard .ph{flex:1;min-height:0}
+  .pcard .meta{font-size:7.5pt}
+  .pcard .ph{position:relative}
+  .pinb{font-size:7pt;padding:1.4mm 2mm;left:2mm;top:2mm}
+  .pcard h3{font-size:10.5pt;line-height:1.35;height:2.7em;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+  .pcard .loc{font-size:8.5pt;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pfill{background:var(--navy);color:#fff;border-radius:3px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:3mm;padding:10mm;min-height:0}
+  .lg-fill{font-size:5.5mm}
+  .pfill .eyebrow{color:var(--gold-lt)}
+  .pfill h3{font-size:18pt;font-weight:500;line-height:1.35;color:#fff}
+  .pfill h3::after{content:"";display:block;width:22mm;height:1px;background:var(--gold-lt);margin-top:4mm}
+  .pfill p{font-size:11pt;color:rgba(255,255,255,.85)}
+  .pfill p b{color:var(--gold-lt);font-weight:500}
+
+  /* ติดต่อ */
+  .contact{background:var(--navy);color:#F3EAD8}
+  .contact .contact-grid{display:grid;grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:8mm;flex:1;min-height:0}
+  .contact figure{min-height:0;align-self:stretch;height:100%;position:relative;overflow:hidden;border-radius:var(--radius)}
+  .contact figure img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 18%}
+  .line-box{margin-top:3mm;gap:5mm}
+  .btn-line{padding:2mm 4mm 2mm 2mm}
+  .btn-line .line-ic{width:11mm;height:11mm}
+  .btn-line b{font-size:13pt}.btn-line small{font-size:8.5pt}
+  .line-qr{width:22mm;height:22mm;border-radius:2px}
+  .line-url{font-size:8.5pt;color:#E6D5B8;line-height:1.5}
+  .socials{margin-top:4mm;gap:3mm}
+  .socials a{font-size:9.5pt;padding:1.6mm 4mm 1.6mm 2mm}
+  .socials svg{width:7.5mm;height:7.5mm;padding:1.5mm}
+  .socials small{font-size:7.5pt}
+  .line-url a{color:var(--gold-lt);text-decoration:none;font-family:var(--mono)}
+  .contact h2{font-size:26pt;margin-top:2mm}
+  .contact .person{margin-top:4mm;padding-top:4mm}
+  .rows{margin-top:2mm}.row{padding:3mm 0}
+  .row .v{font-size:16pt}
+  .contact-logo{position:absolute;top:19mm;right:46mm}
+  .lg-contact{font-size:4.2mm}
+}
+
+/* ===== v12 ธีมไฟ·ทอง·ดิน: แดงอิฐ = สีหลัก, ทอง = เส้นเน้น, ส้ม = ไฮไลต์, น้ำตาลดิน = ตัวหนังสือ, ครีม = พื้น ===== */
+.head h2,.phead h2{color:var(--fire)}
+.eyebrow{color:var(--fire)}
+.hero .eyebrow,.contact .eyebrow,.pfill .eyebrow{color:var(--gold-lt)}
+.btn-gold{background:var(--fire);color:#fff}
+.btn-gold:hover{background:var(--sun);color:#fff}
+.hero h1 em{color:var(--sun)}
+.hero .stamp{color:#fff;border-color:var(--sun)}
+.pinb{background:var(--fire);color:#fff}
+.chip[aria-pressed="true"]{background:var(--fire);border-color:var(--fire);color:#fff}
+.chip:hover{border-color:var(--sun)}
+.compare .tag.r{background:var(--fire);color:#fff}
+.steps li::after{background:var(--sun)}
+.pillars div{border-top-color:var(--fire)}
+.links a:hover,.row a.v:hover{color:var(--sun)}
+.pdf:hover{background:var(--gold);color:var(--deep)}
+.nav{border-bottom:2px solid var(--fire)}
+.fact b{color:var(--fire)}
+.pfill h3::after{background:var(--sun)}
+@media screen{ .lg-big{font-size:clamp(22px,2.8vw,32px)} .about-hero .biglogo{min-width:0;max-width:100%} }
+
+/* v13 โลโก้ทางการ: MANTA อย่างเดียว ไม่มีบรรทัดล่าง · พื้นสว่าง = ทอง+ดำ */
+.mlogo .mw img{height:1.15em}
+.mlogo .mdiv{margin-block:-.05em}
+.mlogo.on-light .mdiv{background:#000}
+
+</style>
+</head>
+<body>
+
+<header class="nav screen-only">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Manta Home Design and Build"><span class="mlogo lg-nav"><img class="mk" src="manta_mark.png" alt=""><i class="mdiv"></i><span class="mw"><img src="manta_word.png" alt="MANTA"></span></span></a>
+    <ul class="links"><li><a href="#about">เกี่ยวกับเรา</a></li><li><a href="#services">บริการ</a></li><li><a href="#works">ผลงาน</a></li><li><a href="#contact">ติดต่อเรา</a></li><li><button type="button" class="pdf" onclick="window.print()">บันทึก PDF</button></li></ul>
+  </div>
+</header>
+
+<main>
+<!-- 01 ปก -->
+<section class="hero pg" id="top">
+  <img src="p19_1.jpg" alt="ต่อเติมครัว · หมู่บ้านพลีโน่ ราชพฤกษ์ 2">
+  <div class="cover-logo print-only"><span class="mlogo lg-cover"><img class="mk" src="manta_mark.png" alt=""><i class="mdiv"></i><span class="mw"><img src="manta_word.png" alt="MANTA"></span></span></div>
+  <span class="stamp">Company Profile · 2026</span>
+  <div class="wrap">
+    <p class="eyebrow">Construction · Renovation · Extension</p>
+    <h1>รับเหมาก่อสร้าง<br>ต่อเติม รีโนเวท <em>ครบวงจร</em></h1>
+    <p class="lede">โดยทีมช่างมืออาชีพ ดูแลตั้งแต่สำรวจหน้างานจนส่งมอบ<br>“ใส่ใจทุกตารางเมตร”</p>
+    <div class="actions screen-only"><a class="btn btn-gold" href="#works">ดูผลงานของเรา</a><a class="btn btn-ghost" href="#contact">นัดสำรวจหน้างาน</a></div>
+    <p class="hcap">ภาพปก: ต่อเติมครัว · หมู่บ้านพลีโน่ ราชพฤกษ์ 2 · PROJECT 19</p>
+  </div>
+</section>
+
+<!-- 02 เกี่ยวกับเรา -->
+<section class="block about-sec pg" id="about">
+  <div class="wrap">
+    <div class="about-hero">
+      <div class="biglogo"><span class="mlogo lg-big"><img class="mk" src="manta_mark.png" alt=""><i class="mdiv"></i><span class="mw"><img src="manta_word.png" alt="MANTA"></span></span></div>
+      <blockquote>มุ่งเป็นผู้ให้บริการงานก่อสร้างและรีโนเวทที่ลูกค้า<span>เข้าถึงง่าย โปร่งใส และไว้ใจได้</span>ในทุกขั้นตอน</blockquote>
+    </div>
+    <div class="ruler"></div>
+    <div class="head"><p class="eyebrow">About us — เกี่ยวกับเรา</p>
+      <h2>ทีมช่างและวิศวกร ดูแลงานบ้านครบวงจร</h2>
+      <p>งานก่อสร้าง รีโนเวท และต่อเติม ใส่ใจคุณภาพวัสดุ มาตรฐานงาน และความปลอดภัยทุกขั้นตอน</p></div>
+    <div class="facts">
+      <div class="fact"><b>22</b><span>โครงการในพอร์ตผลงาน</span></div>
+      <div class="fact"><b>2,000<sub>ตร.ม.</sub></b><span>โรงจอดรถเมทัลชีทงานเดียว</span></div>
+      <div class="fact"><b>3</b><span>หมวด ก่อสร้าง รีโนเวท ต่อเติม</span></div>
+      <div class="fact"><b>บ้าน → สถานี</b><span>รับงานทั้งเล็กและใหญ่</span></div>
+    </div>
+    <div class="pillars">
+      <div><h3>วัสดุมีคุณภาพ</h3><p>เลือกให้เหมาะกับหน้างานและงบ</p></div>
+      <div><h3>มาตรฐานงานช่าง</h3><p>ควบคุมงานตลอดโครงการ</p></div>
+      <div><h3>ปลอดภัยทุกขั้นตอน</h3><p>ป้องกันพื้นที่และทรัพย์สินลูกค้า</p></div>
+    </div>
+  </div>
+  <div class="pfoot print-only"><span>Manta Home Design and Build · ใส่ใจทุกตารางเมตร</span><b>02</b></div>
+</section>
+
+<!-- 03 บริการ -->
+<section class="block svc-sec pg" id="services">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">Services — การบริการ</p><h2>งานที่เรารับทำ</h2></div>
+    <div class="services"><article class="svc"><div class="ph"><img src="p05_6.jpg" alt="หลังคาโครงเหล็ก"></div><div class="sc"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 15 16 5l13 10"/><path d="M7 12v15M25 12v15M7 19h18M11 19l5-6 5 6"/></svg></span><div><h3>หลังคาโครงเหล็ก</h3><p>โรงจอดรถ กันสาด เมทัลชีท ไวนิล</p></div></div></article><article class="svc"><div class="ph"><img src="p15_6.jpg" alt="ต่อเติมห้อง"></div><div class="sc"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="4" y="9" width="16" height="18"/><path d="M20 15h8v12h-8"/><path d="M24 4v6M21 7h6"/></svg></span><div><h3>ต่อเติมห้อง</h3><p>ครัว ซักล้าง ห้องเก็บของ</p></div></div></article><article class="svc"><div class="ph"><img src="p12_4.jpg" alt="พื้นและกระเบื้อง"></div><div class="sc"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="1"/><path d="M4 16h24M16 4v24M10 4v12M22 16v12"/></svg></span><div><h3>พื้นและกระเบื้อง</h3><p>ลานจอดรถ พื้นภายนอก ภายใน</p></div></div></article><article class="svc"><div class="ph"><img src="p03_4.jpg" alt="รั้วและระแนง"></div><div class="sc"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 28V9l2.5-3L10 9v19M14.5 28V9L17 6l2.5 3v19M24 28V9l2.5-3L29 9v19"/><path d="M2 13h29M2 22h29"/></svg></span><div><h3>รั้วและระแนง</h3><p>ระแนงบังตา ราวกันตก ประตูรั้ว</p></div></div></article><article class="svc"><div class="ph"><img src="p04_4.jpg" alt="สีและกันซึม"></div><div class="sc"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="18" height="7" rx="1.5"/><path d="M22 7.5h4v7H13v4"/><rect x="11" y="18.5" width="4" height="9" rx="1"/></svg></span><div><h3>สีและกันซึม</h3><p>ซ่อมรั่ว ทาสี รอยร้าว</p></div></div></article><article class="svc"><div class="ph"><img src="p11_6.jpg" alt="ไฟฟ้าและประปา"></div><div class="sc"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3 5 16h7l-2 13 9-16h-7l2-10Z"/><path d="M24 14s-4 4.6-4 7.5a4 4 0 0 0 8 0C28 18.6 24 14 24 14Z"/></svg></span><div><h3>ไฟฟ้าและประปา</h3><p>ห้องน้ำ ท่อ สุขภัณฑ์</p></div></div></article></div>
+  </div>
+  <div class="pfoot print-only"><span>Manta Home Design and Build · ใส่ใจทุกตารางเมตร</span><b>03</b></div>
+</section>
+
+<!-- 04 ก่อน/หลัง -->
+<section class="block ba-sec" id="works">
+  <div class="wrap">
+    <div class="head screen-only"><p class="eyebrow">Before · After — ก่อนและหลัง</p><h2>ก่อนและหลังปรับปรุง</h2><p>ลากแถบกลางภาพไปซ้ายขวาเพื่อเทียบสภาพก่อนเริ่มงานกับวันส่งมอบ</p></div>
+    <div class="ba-grid">
+<figure class="ba pg">
+  <div class="phead print-only"><p class="eyebrow">Before · After — ก่อนและหลัง</p><h2>จากห้องเก็บแท็งก์น้ำ เป็นครัวใหม่</h2><p class="ploc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>รีโนเวทบ้านเก่า ต่อเติมครัว และโรงจอดรถ · หมู่บ้าน Plus City Park ซอย 3</span></p></div>
+  <div class="compare main"><img src="p08_4.jpg" alt="หลัง: จากห้องเก็บแท็งก์น้ำ เป็นครัวใหม่"><img class="before" src="p08_3.jpg" alt="ก่อน: จากห้องเก็บแท็งก์น้ำ เป็นครัวใหม่"><span class="tag l">ก่อน</span><span class="tag r">หลัง</span><div class="bar"></div><div class="knob" aria-hidden="true">⇆</div><input type="range" min="0" max="100" value="50" aria-label="เลื่อนเทียบก่อนและหลัง: จากห้องเก็บแท็งก์น้ำ เป็นครัวใหม่"></div>
+  <div class="sub print-only"><div class="compare "><img src="p08_2.jpg" alt="หลัง: หน้าบ้าน"><img class="before" src="p08_1.jpg" alt="ก่อน: หน้าบ้าน"><span class="tag l">ก่อน</span><span class="tag r">หลัง</span><div class="bar"></div><div class="knob" aria-hidden="true">⇆</div><input type="range" min="0" max="100" value="50" aria-label="เลื่อนเทียบก่อนและหลัง: หน้าบ้าน"></div></div>
+  <figcaption class="screen-only"><b>จากห้องเก็บแท็งก์น้ำ เป็นครัวใหม่</b><span>หมู่บ้าน Plus City Park ซอย 3 · PROJECT 08</span></figcaption>
+  <div class="pfoot print-only"><span>Manta Home Design and Build · ใส่ใจทุกตารางเมตร</span><b>04</b></div>
+</figure>
+<figure class="ba pg">
+  <div class="phead print-only"><p class="eyebrow">Before · After — ก่อนและหลัง</p><h2>ข้างบ้านรก กลายเป็นพื้นที่ใช้งาน</h2><p class="ploc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>รีโนเวท ต่อเติมครัว และโรงจอดรถหน้าบ้าน · หมู่บ้านศุภาลัย รัตนาธิเบศร์</span></p></div>
+  <div class="compare main"><img src="p14_2.jpg" alt="หลัง: ข้างบ้านรก กลายเป็นพื้นที่ใช้งาน"><img class="before" src="p14_3.jpg" alt="ก่อน: ข้างบ้านรก กลายเป็นพื้นที่ใช้งาน"><span class="tag l">ก่อน</span><span class="tag r">หลัง</span><div class="bar"></div><div class="knob" aria-hidden="true">⇆</div><input type="range" min="0" max="100" value="50" aria-label="เลื่อนเทียบก่อนและหลัง: ข้างบ้านรก กลายเป็นพื้นที่ใช้งาน"></div>
+  <div class="sub print-only"><div class="compare "><img src="p14_4.jpg" alt="หลัง: หน้าบ้าน"><img class="before" src="p14_1.jpg" alt="ก่อน: หน้าบ้าน"><span class="tag l">ก่อน</span><span class="tag r">หลัง</span><div class="bar"></div><div class="knob" aria-hidden="true">⇆</div><input type="range" min="0" max="100" value="50" aria-label="เลื่อนเทียบก่อนและหลัง: หน้าบ้าน"></div></div>
+  <figcaption class="screen-only"><b>ข้างบ้านรก กลายเป็นพื้นที่ใช้งาน</b><span>หมู่บ้านศุภาลัย รัตนาธิเบศร์ · PROJECT 14</span></figcaption>
+  <div class="pfoot print-only"><span>Manta Home Design and Build · ใส่ใจทุกตารางเมตร</span><b>05</b></div>
+</figure>
+<figure class="ba pg">
+  <div class="phead print-only"><p class="eyebrow">Before · After — ก่อนและหลัง</p><h2>รีโนเวทบ้านอายุ 20 ปี ทั้งหลัง</h2><p class="ploc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>รีโนเวทบ้านอายุ 20 ปี · หมู่บ้านสรานนท์ ซอย 19 หลังที่ 2</span></p></div>
+  <div class="compare main"><img src="p02_2.jpg" alt="หลัง: รีโนเวทบ้านอายุ 20 ปี ทั้งหลัง"><img class="before" src="p02_1.jpg" alt="ก่อน: รีโนเวทบ้านอายุ 20 ปี ทั้งหลัง"><span class="tag l">ก่อน</span><span class="tag r">หลัง</span><div class="bar"></div><div class="knob" aria-hidden="true">⇆</div><input type="range" min="0" max="100" value="50" aria-label="เลื่อนเทียบก่อนและหลัง: รีโนเวทบ้านอายุ 20 ปี ทั้งหลัง"></div>
+  <div class="sub print-only"><div class="compare "><img src="p02_4.jpg" alt="หลัง: ห้องชั้นบน"><img class="before" src="p02_3.jpg" alt="ก่อน: ห้องชั้นบน"><span class="tag l">ก่อน</span><span class="tag r">หลัง</span><div class="bar"></div><div class="knob" aria-hidden="true">⇆</div><input type="range" min="0" max="100" value="50" aria-label="เลื่อนเทียบก่อนและหลัง: ห้องชั้นบน"></div></div>
+  <figcaption class="screen-only"><b>รีโนเวทบ้านอายุ 20 ปี ทั้งหลัง</b><span>หมู่บ้านสรานนท์ ซอย 19 หลังที่ 2 · PROJECT 02</span></figcaption>
+  <div class="pfoot print-only"><span>Manta Home Design and Build · ใส่ใจทุกตารางเมตร</span><b>06</b></div>
+</figure>
+<figure class="ba pg">
+  <div class="phead print-only"><p class="eyebrow">Before · After — ก่อนและหลัง</p><h2>ซ่อมผนังและสีภายนอก</h2><p class="ploc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>ซ่อมสีภายนอก แก้ห้องน้ำรั่วซึมและรอยร้าว · หมู่บ้านรัตนาธิเบศร์ ซอย 18</span></p></div>
+  <div class="compare main"><img src="p11_2.jpg" alt="หลัง: ซ่อมผนังและสีภายนอก"><img class="before" src="p11_1.jpg" alt="ก่อน: ซ่อมผนังและสีภายนอก"><span class="tag l">ก่อน</span><span class="tag r">หลัง</span><div class="bar"></div><div class="knob" aria-hidden="true">⇆</div><input type="range" min="0" max="100" value="50" aria-label="เลื่อนเทียบก่อนและหลัง: ซ่อมผนังและสีภายนอก"></div>
+  <div class="sub print-only"><div class="compare "><img src="p11_4.jpg" alt="หลัง: ผนังแนวยาว"><img class="before" src="p11_3.jpg" alt="ก่อน: ผนังแนวยาว"><span class="tag l">ก่อน</span><span class="tag r">หลัง</span><div class="bar"></div><div class="knob" aria-hidden="true">⇆</div><input type="range" min="0" max="100" value="50" aria-label="เลื่อนเทียบก่อนและหลัง: ผนังแนวยาว"></div></div>
+  <figcaption class="screen-only"><b>ซ่อมผนังและสีภายนอก</b><span>หมู่บ้านรัตนาธิเบศร์ ซอย 18 · PROJECT 11</span></figcaption>
+  <div class="pfoot print-only"><span>Manta Home Design and Build · ใส่ใจทุกตารางเมตร</span><b>07</b></div>
+</figure>
+    </div>
+  </div>
+</section>
+
+<!-- ขั้นตอน -->
+<section class="block proc-sec pg" id="process">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">How we work — ขั้นตอนการทำงาน</p><h2>6 ขั้นตอน ชัดเจนทุกงวด</h2></div>
+    <ol class="steps"><li><h3>สำรวจหน้างาน</h3><p>วัดจริง ดูสภาพเดิม</p></li><li><h3>ทำแบบ 3D</h3><p>เห็นงานก่อนเริ่ม</p></li><li><h3>เสนอราคา</h3><p>รายการชัดเจน</p></li><li><h3>สัญญา + งวดเงิน</h3><p>จ่ายตามงานที่เสร็จ</p></li><li><h3>ก่อสร้าง</h3><p>อัปเดตความคืบหน้า</p></li><li><h3>ส่งมอบ</h3><p>ตรวจรับร่วมกัน</p></li></ol>
+    <div class="team"><figure><div class="ph"><img src="p05_1.jpg" alt="งานฐานราก"></div><figcaption>งานฐานราก</figcaption></figure><figure><div class="ph"><img src="p03_6.jpg" alt="ติดตั้งระแนง"></div><figcaption>ติดตั้งระแนง</figcaption></figure><figure><div class="ph"><img src="p13_5.jpg" alt="ติดตั้งเคาน์เตอร์"></div><figcaption>ติดตั้งเคาน์เตอร์</figcaption></figure><figure><div class="ph"><img src="p07_2.jpg" alt="รื้อถอนภายใน"></div><figcaption>รื้อถอนภายใน</figcaption></figure></div>
+  </div>
+  <div class="pfoot print-only"><span>Manta Home Design and Build · ใส่ใจทุกตารางเมตร</span><b>08</b></div>
+</section>
+
+<!-- ผลงาน (เว็บ) -->
+<section class="block proj-sec screen-only" id="projects">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">Case Projects — ผลงานของเรา</p><h2>ผลงานจริงจากหน้างาน</h2><p>แตะที่โครงการเพื่อดูภาพทั้งหมด</p></div>
+    <div class="frow"><span class="flab">ประเภทงาน</span><div class="filters" id="filters"></div></div>
+    <div class="frow"><span class="flab">พื้นที่</span><div class="filters" id="filters-a"></div></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+<!-- ผลงาน (พิมพ์) -->
+<section class="pg port print-only "><div class="phead"><p class="eyebrow">Case Projects — ผลงานของเรา</p><h2>ผลงานจริงจากหน้างาน</h2></div><div class="pgrid" style="grid-template-rows:repeat(3,minmax(0,1fr))"><article class="pcard"><div class="ph"><img src="p19_2.jpg" alt="ต่อเติมครัว และห้องซักล้าง"><span class="pinb">ผลงานเด่น</span></div><div class="meta"><span>PROJECT 19</span><i>ต่อเติม</i><em>ครัว · ซักล้าง</em></div><h3>ต่อเติมครัว และห้องซักล้าง</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้านพลีโน่ ราชพฤกษ์ 2 หลังที่ 1</span></div></article><article class="pcard"><div class="ph"><img src="p02_2.jpg" alt="รีโนเวทบ้านอายุ 20 ปี"><span class="pinb">ผลงานเด่น</span></div><div class="meta"><span>PROJECT 02</span><i>รีโนเวท</i><em>ทั้งหลัง</em></div><h3>รีโนเวทบ้านอายุ 20 ปี</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้านสรานนท์ ซอย 19 หลังที่ 2</span></div></article><article class="pcard"><div class="ph"><img src="p18_7.jpg" alt="ต่อเติมครัว ซักล้าง หลังคากันสาด และปูพื้นรอบบ้าน"><span class="pinb">ผลงานเด่น</span></div><div class="meta"><span>PROJECT 18</span><i>ต่อเติม</i><em>ครัว · ซักล้าง</em></div><h3>ต่อเติมครัว ซักล้าง หลังคากันสาด และปูพื้นรอบบ้าน</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้าน Centro บางแค</span></div></article><article class="pcard"><div class="ph"><img src="p01_2.jpg" alt="รีโนเวทบ้านอายุ 20 ปี"></div><div class="meta"><span>PROJECT 01</span><i>รีโนเวท</i><em>ทั้งหลัง</em></div><h3>รีโนเวทบ้านอายุ 20 ปี</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้านสรานนท์ ซอย 19 หลังที่ 1</span></div></article><article class="pcard"><div class="ph"><img src="p03_1.jpg" alt="ต่อเติมโรงจอด โซนซักล้าง และระแนงบังสายตา"></div><div class="meta"><span>PROJECT 03</span><i>ต่อเติม</i><em>โรงจอด · ซักล้าง</em></div><h3>ต่อเติมโรงจอด โซนซักล้าง และระแนงบังสายตา</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้านสรานนท์ ซอย 14</span></div></article><article class="pcard"><div class="ph"><img src="p04_4.jpg" alt="แก้ปัญหาน้ำรั่วซึม ซ่อมแซมหลังคาบ้าน"></div><div class="meta"><span>PROJECT 04</span><i>ซ่อมแซม</i><em>หลังคา</em></div><h3>แก้ปัญหาน้ำรั่วซึม ซ่อมแซมหลังคาบ้าน</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้านสรานนท์ ซอย 21</span></div></article><article class="pcard"><div class="ph"><img src="p05_3.jpg" alt="ฟุตติ้ง โรงจอดรถ มุงเมทัลชีท 2,000 ตร.ม."></div><div class="meta"><span>PROJECT 05</span><i>ก่อสร้าง</i><em>โรงจอด · หลังคา</em></div><h3>ฟุตติ้ง โรงจอดรถ มุงเมทัลชีท 2,000 ตร.ม.</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>ลานจอดรถหมู่บ้านสรานนท์</span></div></article><article class="pcard"><div class="ph"><img src="p06_3.jpg" alt="ปรับปรุงงานสี ราวกันตก สถานีรถไฟ"></div><div class="meta"><span>PROJECT 06</span><i>ซ่อมแซม</i><em>ภายนอก & สี</em></div><h3>ปรับปรุงงานสี ราวกันตก สถานีรถไฟ</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>จังหวัดลพบุรี</span></div></article><article class="pcard"><div class="ph"><img src="p07_4.jpg" alt="รื้อถอนภายในคอนโด 200 ตร.ม. และติดตั้งวัสดุป้องกัน"></div><div class="meta"><span>PROJECT 07</span><i>รีโนเวท</i><em>ภายใน</em></div><h3>รื้อถอนภายในคอนโด 200 ตร.ม. และติดตั้งวัสดุป้องกัน</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>คอนโด Tower Park สุขุมวิท</span></div></article></div><div class="pfoot print-only"><span>Manta Home Design and Build · ใส่ใจทุกตารางเมตร</span><b>09</b></div></section>
+<section class="pg port print-only p2"><div class="phead"><p class="eyebrow">Case Projects — ผลงานของเรา</p><h2>ผลงานจริงจากหน้างาน <small>(ต่อ)</small></h2></div><div class="pgrid" style="grid-template-rows:repeat(3,minmax(0,1fr))"><article class="pcard"><div class="ph"><img src="p08_2.jpg" alt="รีโนเวทบ้านเก่า ต่อเติมครัว และโรงจอดรถ"></div><div class="meta"><span>PROJECT 08</span><i>รีโนเวท</i><em>ครัว · โรงจอด</em></div><h3>รีโนเวทบ้านเก่า ต่อเติมครัว และโรงจอดรถ</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้าน Plus City Park ซอย 3</span></div></article><article class="pcard"><div class="ph"><img src="p09_6.jpg" alt="หลังคากันสาดไวนิลโรงจอดรถ และปูกระเบื้อง"></div><div class="meta"><span>PROJECT 09</span><i>ต่อเติม</i><em>โรงจอด · หลังคา</em></div><h3>หลังคากันสาดไวนิลโรงจอดรถ และปูกระเบื้อง</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้าน Plus City Park ซอย 5</span></div></article><article class="pcard"><div class="ph"><img src="p10_1.jpg" alt="ต่อเติมครัว โรงจอดรถ และห้องเก็บของ"></div><div class="meta"><span>PROJECT 10</span><i>ต่อเติม</i><em>ครัว · โรงจอด</em></div><h3>ต่อเติมครัว โรงจอดรถ และห้องเก็บของ</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้าน S-Gate Life 2</span></div></article><article class="pcard"><div class="ph"><img src="p11_4.jpg" alt="ซ่อมสีภายนอก แก้ห้องน้ำรั่วซึมและรอยร้าว"></div><div class="meta"><span>PROJECT 11</span><i>ซ่อมแซม</i><em>ภายนอก & สี</em></div><h3>ซ่อมสีภายนอก แก้ห้องน้ำรั่วซึมและรอยร้าว</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้านรัตนาธิเบศร์ ซอย 18</span></div></article><article class="pcard"><div class="ph"><img src="p12_4.jpg" alt="ปูกระเบื้องพอร์ซเลนลานจอดรถ"></div><div class="meta"><span>PROJECT 12</span><i>ต่อเติม</i><em>โรงจอด · พื้น</em></div><h3>ปูกระเบื้องพอร์ซเลนลานจอดรถ</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้าน S-Gate Life 2</span></div></article><article class="pcard"><div class="ph"><img src="p13_4.jpg" alt="ปรับปรุงเคาน์เตอร์ครัว และบานกระจกสไลด์"></div><div class="meta"><span>PROJECT 13</span><i>รีโนเวท</i><em>ครัว</em></div><h3>ปรับปรุงเคาน์เตอร์ครัว และบานกระจกสไลด์</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้านสุขนิเวศ สนามบินน้ำ</span></div></article><article class="pcard"><div class="ph"><img src="p14_2.jpg" alt="รีโนเวท ต่อเติมครัว และโรงจอดรถหน้าบ้าน"></div><div class="meta"><span>PROJECT 14</span><i>รีโนเวท</i><em>ครัว · โรงจอด</em></div><h3>รีโนเวท ต่อเติมครัว และโรงจอดรถหน้าบ้าน</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้านศุภาลัย รัตนาธิเบศร์</span></div></article><article class="pcard"><div class="ph"><img src="p15_6.jpg" alt="ต่อเติมครัว และโซนซักล้าง"></div><div class="meta"><span>PROJECT 15</span><i>ต่อเติม</i><em>ครัว · ซักล้าง</em></div><h3>ต่อเติมครัว และโซนซักล้าง</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้าน Q-Asset ราชพฤกษ์</span></div></article><article class="pcard"><div class="ph"><img src="p16_3.jpg" alt="ต่อเติมครัวหลังบ้าน และหลังคาโรงจอดรถ"></div><div class="meta"><span>PROJECT 16</span><i>ต่อเติม</i><em>ครัว · โรงจอด</em></div><h3>ต่อเติมครัวหลังบ้าน และหลังคาโรงจอดรถ</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้านอันดา ปทุมธานี</span></div></article></div><div class="pfoot print-only"><span>Manta Home Design and Build · ใส่ใจทุกตารางเมตร</span><b>10</b></div></section>
+<section class="pg port print-only p2"><div class="phead"><p class="eyebrow">Case Projects — ผลงานของเรา</p><h2>ผลงานจริงจากหน้างาน <small>(ต่อ)</small></h2></div><div class="pgrid" style="grid-template-rows:repeat(3,minmax(0,1fr))"><article class="pcard"><div class="ph"><img src="p17_6.jpg" alt="รีโนเวททาวน์โฮม 4 ชั้น"></div><div class="meta"><span>PROJECT 17</span><i>รีโนเวท</i><em>ทั้งหลัง</em></div><h3>รีโนเวททาวน์โฮม 4 ชั้น</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>นนทบุรี ซอย 20</span></div></article><article class="pcard"><div class="ph"><img src="p20_6.jpg" alt="ต่อเติมครัวหลังบ้าน"></div><div class="meta"><span>PROJECT 20</span><i>ต่อเติม</i><em>ครัว</em></div><h3>ต่อเติมครัวหลังบ้าน</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้านพลีโน่ ราชพฤกษ์ 2 หลังที่ 2</span></div></article><article class="pcard"><div class="ph"><img src="p21_3.jpg" alt="สร้างโรงจอดรถ ฝ้าชายคา งานไฟ และปูพื้น"></div><div class="meta"><span>PROJECT 21</span><i>ต่อเติม</i><em>โรงจอด · พื้น</em></div><h3>สร้างโรงจอดรถ ฝ้าชายคา งานไฟ และปูพื้น</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>นนทบุรี ซอย 15</span></div></article><article class="pcard"><div class="ph"><img src="p22_6.jpg" alt="ต่อเติมครัว ซักล้าง และหลังคาหน้าบ้าน"></div><div class="meta"><span>PROJECT 22</span><i>ต่อเติม</i><em>ครัว · ซักล้าง</em></div><h3>ต่อเติมครัว ซักล้าง และหลังคาหน้าบ้าน</h3><div class="loc"><svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg><span>หมู่บ้านอารียา บางบัวทอง</span></div></article><article class="pfill" style="grid-column:span 2"><span class="mlogo lg-fill"><img class="mk" src="manta_mark.png" alt=""><i class="mdiv"></i><span class="mw"><img src="manta_word.png" alt="MANTA"></span></span><p class="eyebrow">Your Project Next</p><h3>ผลงานถัดไป อาจเป็นบ้านของคุณ</h3><p>ปรึกษาและสำรวจหน้างาน โทร <b>088-894-9044</b></p></article></div><div class="pfoot print-only"><span>Manta Home Design and Build · ใส่ใจทุกตารางเมตร</span><b>11</b></div></section>
+
+<!-- ติดต่อ -->
+<section class="block contact pg" id="contact">
+  <div class="wrap contact-grid">
+    <figure><img src="owner.jpg" alt="คุณกฤษฎา สาระพงษ์ หุ้นส่วนผู้จัดการ"></figure>
+    <div>
+      <p class="eyebrow">Contact — ติดต่อเรา</p>
+      <h2>ปรึกษางานบ้านกับเรา</h2>
+      <p class="sub">สำรวจหน้างานก่อนเสนอราคา</p>
+      <div class="person"><b>กฤษฎา สาระพงษ์</b><span>หุ้นส่วนผู้จัดการ</span></div>
+      <div class="rows">
+        <div class="row"><div><span class="k">Phone</span><a class="v" href="tel:0888949044">088-894-9044</a></div><button class="copy screen-only" type="button" data-copy="0888949044">คัดลอกเบอร์</button></div>
+        <div class="row"><div><span class="k">Email</span><a class="v" href="mailto:manta.homedesign@gmail.com">manta.homedesign@gmail.com</a></div><button class="copy screen-only" type="button" data-copy="manta.homedesign@gmail.com">คัดลอกอีเมล</button></div>
+      </div>
+      <div class="line-box">
+        <a class="btn-line" href="https://line.me/ti/p/PT93TSb4DX" target="_blank" rel="noopener"><svg class="line-ic" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#06C755"/><path fill="#fff" d="M24 9.5c-9.1 0-16.5 6-16.5 13.4 0 6.6 5.9 12.2 13.8 13.2.5.1 1.3.4 1.5.9.2.4.1 1.1.1 1.5l-.2 1.4c-.1.4-.3 1.6 1.4.9 1.7-.7 9.3-5.5 12.7-9.4 2.3-2.6 3.5-5.2 3.5-8.5C40.5 15.5 33.1 9.5 24 9.5z"/><g fill="#06C755"><path d="M14.3 19.2h-1.2c-.2 0-.3.1-.3.3v7.4c0 .2.1.3.3.3h4.6c.2 0 .3-.1.3-.3v-1.2c0-.2-.1-.3-.3-.3h-3.1v-5.9c0-.2-.1-.3-.3-.3z"/><rect x="19.2" y="19.2" width="1.8" height="8" rx=".3"/><path d="M28.4 19.2h-1.2c-.2 0-.3.1-.3.3v4.4l-3.4-4.6-.3-.1h-1.2c-.2 0-.3.1-.3.3v7.4c0 .2.1.3.3.3h1.2c.2 0 .3-.1.3-.3v-4.4l3.4 4.6.3.1h1.2c.2 0 .3-.1.3-.3v-7.4c0-.2-.1-.3-.3-.3z"/><path d="M35.2 20.7v-1.2c0-.2-.1-.3-.3-.3h-4.6c-.2 0-.3.1-.3.3v7.4c0 .2.1.3.3.3h4.6c.2 0 .3-.1.3-.3v-1.2c0-.2-.1-.3-.3-.3h-3.1v-1.3h3.1c.2 0 .3-.1.3-.3v-1.2c0-.2-.1-.3-.3-.3h-3.1V21h3.1c.2 0 .3-.1.3-.3z"/></g></svg><span><b>แอดไลน์</b><small>คุยงาน ส่งรูปหน้างานได้เลย</small></span></a>
+        <img class="line-qr print-only" src="line_qr.svg" alt="QR แอดไลน์">
+        <span class="line-url print-only">สแกน QR หรือแตะลิงก์<br><a href="https://line.me/ti/p/PT93TSb4DX">line.me/ti/p/PT93TSb4DX</a></span>
+      </div>
+      <div class="socials"><a href="https://www.tiktok.com/@89.millions.home" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a7.6 7.6 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.7z"/></svg><span>TikTok<small>@89.millions.home</small></span></a><a href="https://www.instagram.com/89millions_home" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>Instagram<small>@89millions_home</small></span></a></div>
+    </div>
+  </div>
+  <div class="contact-logo print-only"><span class="mlogo lg-contact on-light"><img class="mk" src="manta_mark_dark.png" alt=""><i class="mdiv"></i><span class="mw"><img src="manta_word_dark.png" alt="MANTA"></span></span></div>
+  <div class="pfoot dk print-only"><span>Manta Home Design and Build · ใส่ใจทุกตารางเมตร</span><b>12</b></div>
+</section>
+</main>
+
+<footer class="screen-only"><div class="wrap"><span><b>Manta Home Design and Build</b> · 088-894-9044</span><span>ใส่ใจทุกตารางเมตร</span></div></footer>
+
+<dialog id="lb" aria-labelledby="lb-title">
+  <div class="lb">
+    <div class="lb-top"><div><h3 id="lb-title"></h3><p id="lb-loc"></p></div><button class="lb-btn" id="lb-close" type="button" aria-label="ปิด">✕</button></div>
+    <div class="lb-stage"><img id="lb-img" alt=""><button class="lb-btn lb-prev" id="lb-prev" type="button" aria-label="ภาพก่อนหน้า">‹</button><button class="lb-btn lb-next" id="lb-next" type="button" aria-label="ภาพถัดไป">›</button></div>
+    <div class="lb-thumbs" id="lb-thumbs"></div>
+  </div>
+</dialog>
+
+<script>
+/* ===== รายการผลงาน =====
+   เพิ่มรูปในโปรเจค: วางไฟล์ไว้ชั้นเดียวกับ index.html ชื่อ pเลขโปรเจค2หลัก_ลำดับ.jpg (เช่น p03_7.jpg, p03_8.jpg)
+   แล้วแก้ "photos" ของโปรเจคนั้นเป็นจำนวนรูปทั้งหมด (เช่น 6 → 8) · "cover" = รูปที่ใช้เป็นหน้าปกโปรเจค */
+const P=[
+{"n": 19, "photos": 8, "cover": 2, "c": "ต่อเติม", "a": ["ครัว", "ซักล้าง"], "pin": true, "t": "ต่อเติมครัว และห้องซักล้าง", "l": "หมู่บ้านพลีโน่ ราชพฤกษ์ 2 หลังที่ 1"},
+{"n": 2, "photos": 6, "cover": 2, "c": "รีโนเวท", "a": ["ทั้งหลัง"], "pin": true, "t": "รีโนเวทบ้านอายุ 20 ปี", "l": "หมู่บ้านสรานนท์ ซอย 19 หลังที่ 2"},
+{"n": 18, "photos": 8, "cover": 7, "c": "ต่อเติม", "a": ["ครัว", "ซักล้าง", "หลังคา", "พื้น"], "pin": true, "t": "ต่อเติมครัว ซักล้าง หลังคากันสาด และปูพื้นรอบบ้าน", "l": "หมู่บ้าน Centro บางแค"},
+{"n": 1, "photos": 6, "cover": 2, "c": "รีโนเวท", "a": ["ทั้งหลัง"], "pin": false, "t": "รีโนเวทบ้านอายุ 20 ปี", "l": "หมู่บ้านสรานนท์ ซอย 19 หลังที่ 1"},
+{"n": 3, "photos": 6, "cover": 1, "c": "ต่อเติม", "a": ["โรงจอด", "ซักล้าง"], "pin": false, "t": "ต่อเติมโรงจอด โซนซักล้าง และระแนงบังสายตา", "l": "หมู่บ้านสรานนท์ ซอย 14"},
+{"n": 4, "photos": 6, "cover": 4, "c": "ซ่อมแซม", "a": ["หลังคา"], "pin": false, "t": "แก้ปัญหาน้ำรั่วซึม ซ่อมแซมหลังคาบ้าน", "l": "หมู่บ้านสรานนท์ ซอย 21"},
+{"n": 5, "photos": 6, "cover": 3, "c": "ก่อสร้าง", "a": ["โรงจอด", "หลังคา"], "pin": false, "t": "ฟุตติ้ง โรงจอดรถ มุงเมทัลชีท 2,000 ตร.ม.", "l": "ลานจอดรถหมู่บ้านสรานนท์"},
+{"n": 6, "photos": 6, "cover": 3, "c": "ซ่อมแซม", "a": ["ภายนอก & สี"], "pin": false, "t": "ปรับปรุงงานสี ราวกันตก สถานีรถไฟ", "l": "จังหวัดลพบุรี"},
+{"n": 7, "photos": 6, "cover": 4, "c": "รีโนเวท", "a": ["ภายใน"], "pin": false, "t": "รื้อถอนภายในคอนโด 200 ตร.ม. และติดตั้งวัสดุป้องกัน", "l": "คอนโด Tower Park สุขุมวิท"},
+{"n": 8, "photos": 6, "cover": 2, "c": "รีโนเวท", "a": ["ครัว", "โรงจอด"], "pin": false, "t": "รีโนเวทบ้านเก่า ต่อเติมครัว และโรงจอดรถ", "l": "หมู่บ้าน Plus City Park ซอย 3"},
+{"n": 9, "photos": 6, "cover": 6, "c": "ต่อเติม", "a": ["โรงจอด", "หลังคา", "พื้น"], "pin": false, "t": "หลังคากันสาดไวนิลโรงจอดรถ และปูกระเบื้อง", "l": "หมู่บ้าน Plus City Park ซอย 5"},
+{"n": 10, "photos": 6, "cover": 1, "c": "ต่อเติม", "a": ["ครัว", "โรงจอด"], "pin": false, "t": "ต่อเติมครัว โรงจอดรถ และห้องเก็บของ", "l": "หมู่บ้าน S-Gate Life 2"},
+{"n": 11, "photos": 6, "cover": 4, "c": "ซ่อมแซม", "a": ["ภายนอก & สี"], "pin": false, "t": "ซ่อมสีภายนอก แก้ห้องน้ำรั่วซึมและรอยร้าว", "l": "หมู่บ้านรัตนาธิเบศร์ ซอย 18"},
+{"n": 12, "photos": 6, "cover": 4, "c": "ต่อเติม", "a": ["โรงจอด", "พื้น"], "pin": false, "t": "ปูกระเบื้องพอร์ซเลนลานจอดรถ", "l": "หมู่บ้าน S-Gate Life 2"},
+{"n": 13, "photos": 6, "cover": 4, "c": "รีโนเวท", "a": ["ครัว"], "pin": false, "t": "ปรับปรุงเคาน์เตอร์ครัว และบานกระจกสไลด์", "l": "หมู่บ้านสุขนิเวศ สนามบินน้ำ"},
+{"n": 14, "photos": 6, "cover": 2, "c": "รีโนเวท", "a": ["ครัว", "โรงจอด"], "pin": false, "t": "รีโนเวท ต่อเติมครัว และโรงจอดรถหน้าบ้าน", "l": "หมู่บ้านศุภาลัย รัตนาธิเบศร์"},
+{"n": 15, "photos": 6, "cover": 6, "c": "ต่อเติม", "a": ["ครัว", "ซักล้าง"], "pin": false, "t": "ต่อเติมครัว และโซนซักล้าง", "l": "หมู่บ้าน Q-Asset ราชพฤกษ์"},
+{"n": 16, "photos": 8, "cover": 3, "c": "ต่อเติม", "a": ["ครัว", "โรงจอด", "หลังคา"], "pin": false, "t": "ต่อเติมครัวหลังบ้าน และหลังคาโรงจอดรถ", "l": "หมู่บ้านอันดา ปทุมธานี"},
+{"n": 17, "photos": 8, "cover": 6, "c": "รีโนเวท", "a": ["ทั้งหลัง"], "pin": false, "t": "รีโนเวททาวน์โฮม 4 ชั้น", "l": "นนทบุรี ซอย 20"},
+{"n": 20, "photos": 6, "cover": 6, "c": "ต่อเติม", "a": ["ครัว"], "pin": false, "t": "ต่อเติมครัวหลังบ้าน", "l": "หมู่บ้านพลีโน่ ราชพฤกษ์ 2 หลังที่ 2"},
+{"n": 21, "photos": 6, "cover": 3, "c": "ต่อเติม", "a": ["โรงจอด", "พื้น"], "pin": false, "t": "สร้างโรงจอดรถ ฝ้าชายคา งานไฟ และปูพื้น", "l": "นนทบุรี ซอย 15"},
+{"n": 22, "photos": 7, "cover": 6, "c": "ต่อเติม", "a": ["ครัว", "ซักล้าง", "หลังคา"], "pin": false, "t": "ต่อเติมครัว ซักล้าง และหลังคาหน้าบ้าน", "l": "หมู่บ้านอารียา บางบัวทอง"}
+];
+const src=(n,i)=>`p${String(n).padStart(2,"0")}_${i}.jpg`;
+document.querySelectorAll(".compare").forEach(c=>{const i=c.querySelector("input");i.addEventListener("input",e=>c.style.setProperty("--x",e.target.value+"%"))});
+const cats=["ทั้งหมด","รีโนเวท","ต่อเติม","ซ่อมแซม","ก่อสร้าง"];
+const areas=["ทั้งหมด",...["ครัว", "ซักล้าง", "โรงจอด", "หลังคา", "ทั้งหลัง", "พื้น", "ภายนอก & สี", "ภายใน"]];
+const fl=document.getElementById("filters"),fa=document.getElementById("filters-a"),grid=document.getElementById("grid");let cur="ทั้งหมด",curA="ทั้งหมด";
+const pin='<svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M6 13s5-4.2 5-7.8A5 5 0 0 0 1 5.2C1 8.8 6 13 6 13Z" stroke="currentColor"/><circle cx="6" cy="5.3" r="1.7" stroke="currentColor"/></svg>';
+cats.forEach(c=>{const b=document.createElement("button");b.type="button";b.className="chip";
+  const cnt=c==="ทั้งหมด"?P.length:P.filter(p=>p.c===c).length;b.innerHTML=`${c}<small>${cnt}</small>`;b.setAttribute("aria-pressed",c===cur);
+  b.onclick=()=>{cur=c;fl.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===b));render()};fl.appendChild(b)});
+areas.forEach(a=>{const b=document.createElement("button");b.type="button";b.className="chip";
+  const cnt=a==="ทั้งหมด"?P.length:P.filter(p=>p.a.includes(a)).length;b.innerHTML=`${a}<small>${cnt}</small>`;b.setAttribute("aria-pressed",a===curA);
+  b.onclick=()=>{curA=a;fa.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===b));render()};fa.appendChild(b)});
+function render(){grid.innerHTML="";const L=P.filter(p=>(cur==="ทั้งหมด"||p.c===cur)&&(curA==="ทั้งหมด"||p.a.includes(curA)));
+  if(!L.length)grid.innerHTML='<p class="empty">ยังไม่มีผลงานในหมวดนี้</p>';
+  L.forEach(p=>{const b=document.createElement("button");b.type="button";b.className="card";
+  b.innerHTML=`<div class="ph"><img src="${src(p.n,p.cover)}" alt=""><span class="count">${p.photos} ภาพ</span>${p.pin?'<span class="pinb">ผลงานเด่น</span>':''}</div><div class="meta"><span>PROJECT ${String(p.n).padStart(2,"0")}</span><i>${p.c}</i><em>${p.a.join(" · ")}</em></div><h3>${p.t}</h3><div class="loc">${pin}<span>${p.l}</span></div>`;
+  b.onclick=()=>openLB(p,p.cover);grid.appendChild(b)})}
+render();
+const dlg=document.getElementById("lb"),img=document.getElementById("lb-img"),th=document.getElementById("lb-thumbs");let cp=null,ci=1;
+function show(i){const N=cp.photos;ci=((i-1)%N+N)%N+1;img.src=src(cp.n,ci);img.alt=`${cp.t} ภาพที่ ${ci} จาก ${N}`;th.querySelectorAll("button").forEach((b,k)=>b.setAttribute("aria-current",k+1===ci))}
+function openLB(p,i){cp=p;document.getElementById("lb-title").textContent=p.t;document.getElementById("lb-loc").textContent=`${p.l} · PROJECT ${String(p.n).padStart(2,"0")}`;th.innerHTML="";
+  for(let k=1;k<=p.photos;k++){const b=document.createElement("button");b.type="button";b.setAttribute("aria-label",`ภาพที่ ${k}`);b.innerHTML=`<img src="${src(p.n,k)}" alt="">`;b.onclick=()=>show(k);th.appendChild(b)}
+  show(i);dlg.showModal()}
+document.getElementById("lb-prev").onclick=()=>show(ci-1);document.getElementById("lb-next").onclick=()=>show(ci+1);document.getElementById("lb-close").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{if(e.target.classList.contains("lb-stage"))dlg.close()});
+dlg.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(ci-1);if(e.key==="ArrowRight")show(ci+1)});
+let sx=null;img.addEventListener("touchstart",e=>sx=e.touches[0].clientX,{passive:true});
+img.addEventListener("touchend",e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)show(ci+(d<0?1:-1));sx=null});
+document.querySelectorAll(".copy").forEach(b=>b.addEventListener("click",()=>{const t=b.dataset.copy,o=b.textContent;
+  navigator.clipboard?.writeText(t).then(()=>{b.textContent="คัดลอกแล้ว";setTimeout(()=>b.textContent=o,1600)})}));
+</script>
+</body>
+</html>
